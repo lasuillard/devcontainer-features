@@ -39,7 +39,7 @@ Run `nix develop` to start the development environment, then run `just install` 
 
 We also provide a Dev Container configuration ([devcontainer.json](./.devcontainer.example/devcontainer.json)) that sets up Nix and Docker (DinD).
 
-## ⌨️ Adding a new feature
+## Adding a new feature
 
 You can add a new feature as follows:
 
