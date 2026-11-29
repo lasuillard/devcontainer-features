@@ -4,7 +4,7 @@
 
 A personal collection of [Dev Container Features](https://containers.dev/implementors/features/).
 
-## ✨ Using features
+## Using features
 
 You can view available features in the [src](./src) directory. You can use them in your `devcontainer.json` file. For example:
 
@@ -14,10 +14,10 @@ You can view available features in the [src](./src) directory. You can use them 
 }
 ```
 
-## 🧑‍💻 Development
+## Development
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md) for development instructions.
 
-## 📜 License
+## License
 
 This project is licensed under the MIT License.
